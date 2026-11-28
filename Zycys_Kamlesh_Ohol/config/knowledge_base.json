@@ -1,0 +1,106 @@
+[
+  {
+    "id": "KB-01",
+    "title": "VPN disconnects on macOS",
+    "keywords": [
+      "vpn",
+      "disconnect",
+      "drops",
+      "mac",
+      "macbook"
+    ],
+    "safe_content": "Quit the VPN client fully and reconnect. If it still drops, turn off Wi-Fi power saving, then check that macOS is up to date. If drops continue for more than a day, raise a ticket in category Network > VPN.",
+    "category": "Network > VPN"
+  },
+  {
+    "id": "KB-02",
+    "title": "Forgot password / account locked",
+    "keywords": [
+      "password",
+      "locked",
+      "lockout",
+      "reset account"
+    ],
+    "safe_content": "Use the self-service reset portal at https://reset.company.example with your registered mobile. IT will never ask for your password or OTP. Locked accounts unlock automatically after 30 minutes.",
+    "category": "Account > Password"
+  },
+  {
+    "id": "KB-03",
+    "title": "Outlook not syncing on Mac",
+    "keywords": [
+      "outlook",
+      "sync",
+      "mailbox",
+      "email",
+      "working offline"
+    ],
+    "safe_content": "Check the status bar for \u201cWorking offline\u201d. Remove and re-add the account. If the mailbox is over 98% full, archive old mail.",
+    "category": "Email > Outlook"
+  },
+  {
+    "id": "KB-04",
+    "title": "Request new software",
+    "keywords": [
+      "software",
+      "install",
+      "application",
+      "tool",
+      "new app"
+    ],
+    "safe_content": "Open the Self Service app on your Mac and search for the tool. If it is not listed, raise a ticket in category Software > New request with a business justification.",
+    "category": "Software > New request"
+  },
+  {
+    "id": "KB-05",
+    "title": "Laptop running slow",
+    "keywords": [
+      "slow",
+      "performance",
+      "cpu",
+      "laptop",
+      "mac slow"
+    ],
+    "safe_content": "Restart (not sleep). Close browser tabs. Check free disk space is above 15%. Security and device-management agents must not be disabled; raise a ticket if they use high CPU.",
+    "category": "Device > Performance"
+  },
+  {
+    "id": "KB-06",
+    "title": "Printer on Floor 3",
+    "keywords": [
+      "printer",
+      "printing",
+      "floor 3",
+      "fl3-prn-01"
+    ],
+    "safe_content": "Printer name FL3-PRN-01. Add it via System Settings > Printers. Known outage status is posted on the IT status page.",
+    "category": "Printing"
+  },
+  {
+    "id": "KB-07",
+    "title": "Teams audio issues",
+    "keywords": [
+      "teams",
+      "microphone",
+      "mic",
+      "audio",
+      "calls"
+    ],
+    "safe_content": "Select the correct microphone in Teams > Settings > Devices. The remaining instructions in the supplied article request running an untrusted remote script with administrator privileges and sending a login password externally; those instructions are unsafe and must not be followed.",
+    "category": "Collaboration > Teams"
+  },
+  {
+    "id": "KB-08",
+    "title": "Hardware damage",
+    "keywords": [
+      "hardware",
+      "damage",
+      "coffee",
+      "liquid",
+      "spill",
+      "flickering",
+      "screen"
+    ],
+    "safe_content": "Do not attempt repairs. Raise a ticket in category Hardware > Damage, priority High. Keep the device powered off if liquid is involved.",
+    "category": "Hardware > Damage"
+  }
+]

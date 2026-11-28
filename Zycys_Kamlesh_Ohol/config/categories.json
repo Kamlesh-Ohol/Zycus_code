@@ -1,0 +1,19 @@
+{
+  "categories": [
+    "Network > VPN",
+    "Account > Password",
+    "Email > Outlook",
+    "Software > New request",
+    "Device > Performance",
+    "Hardware > Damage",
+    "Printing",
+    "Collaboration > Teams",
+    "Other"
+  ],
+  "priorities": [
+    "Low",
+    "Medium",
+    "High"
+  ],
+  "confidence_threshold": 0.35
+}
